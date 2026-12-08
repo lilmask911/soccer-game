@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Cup Soccer — 5-a-side arcade football</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0b0e18; color: #f2f5f7; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 16px; }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: #0b0e18; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  footer { margin-top: 12px; font-size: 13px; color: #9aa3b2; line-height: 1.6; }
+  footer b { color: #f2f5f7; }
+  h1 { font-size: 20px; margin: 0 0 12px; }
+  h1 span { color: #2f7fe0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Neon Cup <span>Soccer</span></h1>
+  <canvas id="game" width="1280" height="720" aria-label="Neon Cup Soccer game"></canvas>
+  <p id="announce" class="sr-only" aria-live="polite"></p>
+  <footer>
+    <b>Move</b> WASD / arrows &nbsp;·&nbsp; <b>Shoot</b> hold Space, release to strike (steer up/down for a corner) &nbsp;·&nbsp; <b>Pass</b> X / J &nbsp;·&nbsp; <b>Sprint</b> Shift &nbsp;·&nbsp; <b>Switch player</b> Tab / Q &nbsp;·&nbsp; <b>Pause</b> P / Esc &nbsp;·&nbsp; <b>Restart</b> R &nbsp;·&nbsp; <b>Mute</b> M<br>
+    Azure FC (you, blue) vs Ember FC (red) — one 2:00 match, 5-a-side. Click or press Enter to kick off.
+  </footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
